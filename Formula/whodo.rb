@@ -1,8 +1,8 @@
 class Whodo < Formula
   desc "Shows which of your coding agents in omp and Paseo is waiting for you"
   homepage "https://github.com/ahmetenesdur/whodo"
-  url "https://github.com/ahmetenesdur/whodo/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "055e301e8f456ccd14a2f382f489d00455fbb92b63240fb29622ccd09ff7a4ff"
+  url "https://github.com/ahmetenesdur/whodo/archive/refs/tags/v0.9.1.tar.gz"
+  sha256 "86df40eccca5f96eb16ddbe7b75190b601c579ca13e2f6ee71c4bc440dfab1a2"
   license "MIT"
 
   uses_from_macos "python"
