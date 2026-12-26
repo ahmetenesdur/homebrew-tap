@@ -1,7 +1,6 @@
 class Whodo < Formula
   desc "Terminal dashboard for omp and Paseo agents"
   homepage "https://github.com/ahmetenesdur/whodo"
-  version "1.0.0"
   license "MIT"
 
   on_macos do
