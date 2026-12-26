@@ -1,0 +1,23 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.system }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew trust "$GITHUB_REPOSITORY_OWNER/tap"
+      - run: brew audit --strict --online --tap "$GITHUB_REPOSITORY_OWNER/tap"
+      - run: brew install --build-from-source "$GITHUB_REPOSITORY_OWNER/tap/whodo"
+      - run: brew test "$GITHUB_REPOSITORY_OWNER/tap/whodo"
