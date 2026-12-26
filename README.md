@@ -6,4 +6,4 @@ brew install ahmetenesdur/tap/whodo
 
 | Formula | |
 |---|---|
-| [whodo](https://github.com/ahmetenesdur/whodo) | See what every one of your AI coding agents is doing, and which one needs you |
+| [whodo](https://github.com/ahmetenesdur/whodo) | See which of your AI coding agents need you, and answer them from the terminal |
