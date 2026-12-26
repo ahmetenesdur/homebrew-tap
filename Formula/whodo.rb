@@ -1,8 +1,8 @@
 class Whodo < Formula
   desc "See what every one of your AI coding agents is doing, and which one needs you"
   homepage "https://github.com/ahmetenesdur/whodo"
-  url "https://github.com/ahmetenesdur/whodo/archive/refs/tags/v0.7.1.tar.gz"
-  sha256 "cf004203a4be7fae8a741415066ad7a3867f225bf2d3ee225bd07850a3ab1383"
+  url "https://github.com/ahmetenesdur/whodo/archive/refs/tags/v0.8.0.tar.gz"
+  sha256 "7a0deb6f417090f6ddbe0f38bd871a0be2f2cdff2bc6b2aef4e9802d3508f696"
   license "MIT"
 
   uses_from_macos "python"
