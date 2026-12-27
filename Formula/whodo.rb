@@ -1,27 +1,27 @@
 class Whodo < Formula
-  desc "See which of your omp and Paseo coding agents need you"
+  desc "See which of your AI coding agents needs you"
   homepage "https://github.com/ahmetenesdur/whodo"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.1.2/whodo-Darwin-arm64.tar.gz"
-      sha256 "b7188ca11fb1079ebd492123cef95eaf59958db88ebe216687af812a7252abc2"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.2.0/whodo-Darwin-arm64.tar.gz"
+      sha256 "f377b2a550f575319a35f738193d054eacc9642172bb46e99e5dbe0cbb00acbc"
     end
     on_intel do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.1.2/whodo-Darwin-x86_64.tar.gz"
-      sha256 "bfacd0755a6f005498a4ab2813542dd0042afcfa71b6492a9dcf888771eb9121"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.2.0/whodo-Darwin-x86_64.tar.gz"
+      sha256 "40468cef075d1a186467258d7703a938beb50ad5fb61663b295d30cbe019a242"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.1.2/whodo-Linux-aarch64.tar.gz"
-      sha256 "ab169ac8cb4225341322217916dbc4c6c84782cd329b5b1f358743551be786f6"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.2.0/whodo-Linux-aarch64.tar.gz"
+      sha256 "1c6d6f06f2bdd51bfc7a7f31511b073e306d27e3b8b25142957e531f5a941413"
     end
     on_intel do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.1.2/whodo-Linux-x86_64.tar.gz"
-      sha256 "0d9fa72509055735e673bc3538c048aaeff5ccfb1b6cd4ce32486698fdda26fd"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.2.0/whodo-Linux-x86_64.tar.gz"
+      sha256 "a7039f8aa27ed8ca01e56ed347e46d3b6dc0af5721f035a73b0816eafa7c9d63"
     end
   end
 
