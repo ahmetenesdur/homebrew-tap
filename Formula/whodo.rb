@@ -5,23 +5,23 @@ class Whodo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.0/whodo-Darwin-arm64.tar.gz"
-      sha256 "7d5a6b0e34fcc4e0b01a2981f5dccc10a1a4a1adc1e3b6f2d4e0920f2ca58aae"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.1/whodo-Darwin-arm64.tar.gz"
+      sha256 "f77b402ff5f7fc039e88149c0e395d594d603b97126eb8657ab5e0e7e4bd7cf7"
     end
     on_intel do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.0/whodo-Darwin-x86_64.tar.gz"
-      sha256 "97e1ee9832ccfa45cdafec3e50c060c65e7f71da22d73dea447ecabc98cf392f"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.1/whodo-Darwin-x86_64.tar.gz"
+      sha256 "7b9506096baa632055f9e909181a8909331a59cf76db12ed8074a7dda13c5c7e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.0/whodo-Linux-aarch64.tar.gz"
-      sha256 "f0d748bd943cf3f1a900c20cea169bbe9d75bf504a39cb4f95df5a677c6f9860"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.1/whodo-Linux-aarch64.tar.gz"
+      sha256 "142bed77c55c1249e261f4fa2d140c587ad78bb22b96f84e19e6df527b12bd6a"
     end
     on_intel do
-      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.0/whodo-Linux-x86_64.tar.gz"
-      sha256 "5a9ed019678b6d5ee92e5f2e07b212dc370f572fc52a70d4af5b482b3506c4c4"
+      url "https://github.com/ahmetenesdur/whodo/releases/download/v1.6.1/whodo-Linux-x86_64.tar.gz"
+      sha256 "323e2f28037203445037ffd730cc039614d5e3bcab1f93988cfd2036ff64ca1e"
     end
   end
 
