@@ -1,5 +1,5 @@
 class Whodo < Formula
-  desc "See what your AI coding agents are doing, on one screen"
+  desc "See which of your AI coding agents needs you, and what the others are doing"
   homepage "https://github.com/ahmetenesdur/whodo"
   license "MIT"
 
